@@ -100,13 +100,6 @@ predict_rating(user_id=42, item_id=1337)
 
 ---
 
-##  Thesis & Documentation
-
--  Full thesis (PDF) – [link to your thesis](#)  
--  Presentation slides – [link to slides](#)  
-
----
-
 ##  Contributing
 
 Contributions are welcome! Feel free to:  
@@ -128,9 +121,6 @@ This project is licensed under the **MIT License** – see the [LICENSE](LICENSE
 
 ---
 
-##  Contact
-
-**Your Name**  
 📧 kshahmir822@gmail.com
 
 ---
@@ -140,7 +130,6 @@ This project is licensed under the **MIT License** – see the [LICENSE](LICENSE
 
 ---
 
-##  Bonus: Badges You Can Add
 
 | Badge | Purpose |
 |-------|---------|
