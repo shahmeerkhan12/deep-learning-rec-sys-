@@ -1,4 +1,3 @@
-```markdown
 # Deep Learning-Based Recommendation System
 
 > *Leveraging Neural Collaborative Filtering for Personalized User Experiences*
@@ -126,9 +125,6 @@ This project is licensed under the **MIT License** – see the [LICENSE](LICENSE
 ---
 
 >  *If you find this project helpful, please give it a star!*
-```
-
----
 
 
 | Badge | Purpose |
